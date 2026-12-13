@@ -1,3 +1,88 @@
+2.0.0 2026-12-15
+  - File names follow TemplateFlow 2.0 (BIDS 1.11.0): 109 files renamed and 31
+    removed. .renames.tsv lists the former names, which the TemplateFlow client
+    serves, with a warning, until its version 27.0.
+  - template_description.json: res blocks follow the file names and the image headers;
+    BIDSVersion 1.11.0, TemplateFlowVersion 2.0.0.
+  - Licenses: License LicenseRef-FreeSurfer (was 'See LICENSE file'); LICENSE holds
+    the text of LicenseRef-FreeSurfer; License of 2 JSON sidecars; docs/licenses/ has
+    the texts of LicenseRef-Brainnetome, LicenseRef-HCPpipelines and MIT.
+  - Atlases: tpl-fsaverage_atlases.tsv describes the atlases (each row generates its
+    atlas-<label>_description.json); fields of the atlas as a whole left 8 JSON
+    sidecars.
+  - template_description.json: Authors corrected.
+  - tpl-fsaverage_atlas-Desikan2006_dseg.json: Provenance corrected.
+  - tpl-fsaverage_atlas-Destrieux2005_dseg.json: Provenance corrected.
+  - tpl-fsaverage_atlas-Destrieux2009_dseg.json: Provenance corrected.
+  - tpl-fsaverage_atlas-Sabuncu2011_dseg.json: Provenance corrected.
+  - tpl-fsaverage_atlas-Schaefer2018_dseg.json: Description corrected.
+  - tpl-fsaverage_atlas-Yeo2011_dseg.json: Provenance corrected.
+  - New files: LICENSE, README.md, docs/atlases/Desikan2006.md,
+    docs/atlases/Destrieux2005.md, docs/atlases/Destrieux2009.md,
+    docs/atlases/Lausanne2018.md, docs/atlases/Sabuncu2011.md,
+    docs/atlases/Schaefer2018.md, docs/atlases/Yeo2011.md,
+    docs/atlases/brainnetome.md,
+    tpl-fsaverage_hemi-L_atlas-Schaefer2018_seg-17n_scale-1000_dseg.tsv,
+    tpl-fsaverage_hemi-L_atlas-Schaefer2018_seg-17n_scale-100_dseg.tsv,
+    tpl-fsaverage_hemi-L_atlas-Schaefer2018_seg-17n_scale-200_dseg.tsv,
+    tpl-fsaverage_hemi-L_atlas-Schaefer2018_seg-17n_scale-300_dseg.tsv,
+    tpl-fsaverage_hemi-L_atlas-Schaefer2018_seg-17n_scale-400_dseg.tsv,
+    tpl-fsaverage_hemi-L_atlas-Schaefer2018_seg-17n_scale-500_dseg.tsv,
+    tpl-fsaverage_hemi-L_atlas-Schaefer2018_seg-17n_scale-600_dseg.tsv,
+    tpl-fsaverage_hemi-L_atlas-Schaefer2018_seg-17n_scale-700_dseg.tsv,
+    tpl-fsaverage_hemi-L_atlas-Schaefer2018_seg-17n_scale-800_dseg.tsv,
+    tpl-fsaverage_hemi-L_atlas-Schaefer2018_seg-17n_scale-900_dseg.tsv,
+    tpl-fsaverage_hemi-L_atlas-Schaefer2018_seg-7n_scale-1000_dseg.tsv,
+    tpl-fsaverage_hemi-L_atlas-Schaefer2018_seg-7n_scale-100_dseg.tsv,
+    tpl-fsaverage_hemi-L_atlas-Schaefer2018_seg-7n_scale-200_dseg.tsv,
+    tpl-fsaverage_hemi-L_atlas-Schaefer2018_seg-7n_scale-300_dseg.tsv,
+    tpl-fsaverage_hemi-L_atlas-Schaefer2018_seg-7n_scale-400_dseg.tsv,
+    tpl-fsaverage_hemi-L_atlas-Schaefer2018_seg-7n_scale-500_dseg.tsv,
+    tpl-fsaverage_hemi-L_atlas-Schaefer2018_seg-7n_scale-600_dseg.tsv,
+    tpl-fsaverage_hemi-L_atlas-Schaefer2018_seg-7n_scale-700_dseg.tsv,
+    tpl-fsaverage_hemi-L_atlas-Schaefer2018_seg-7n_scale-800_dseg.tsv,
+    tpl-fsaverage_hemi-L_atlas-Schaefer2018_seg-7n_scale-900_dseg.tsv,
+    tpl-fsaverage_hemi-L_atlas-Schaefer2018_seg-kong17n_scale-1000_dseg.tsv,
+    tpl-fsaverage_hemi-L_atlas-Schaefer2018_seg-kong17n_scale-100_dseg.tsv,
+    tpl-fsaverage_hemi-L_atlas-Schaefer2018_seg-kong17n_scale-200_dseg.tsv,
+    tpl-fsaverage_hemi-L_atlas-Schaefer2018_seg-kong17n_scale-300_dseg.tsv,
+    tpl-fsaverage_hemi-L_atlas-Schaefer2018_seg-kong17n_scale-400_dseg.tsv,
+    tpl-fsaverage_hemi-L_atlas-Schaefer2018_seg-kong17n_scale-500_dseg.tsv,
+    tpl-fsaverage_hemi-L_atlas-Schaefer2018_seg-kong17n_scale-600_dseg.tsv,
+    tpl-fsaverage_hemi-L_atlas-Schaefer2018_seg-kong17n_scale-700_dseg.tsv,
+    tpl-fsaverage_hemi-L_atlas-Schaefer2018_seg-kong17n_scale-800_dseg.tsv,
+    tpl-fsaverage_hemi-L_atlas-Schaefer2018_seg-kong17n_scale-900_dseg.tsv,
+    tpl-fsaverage_hemi-R_atlas-Schaefer2018_seg-17n_scale-1000_dseg.tsv,
+    tpl-fsaverage_hemi-R_atlas-Schaefer2018_seg-17n_scale-100_dseg.tsv,
+    tpl-fsaverage_hemi-R_atlas-Schaefer2018_seg-17n_scale-200_dseg.tsv,
+    tpl-fsaverage_hemi-R_atlas-Schaefer2018_seg-17n_scale-300_dseg.tsv,
+    tpl-fsaverage_hemi-R_atlas-Schaefer2018_seg-17n_scale-400_dseg.tsv,
+    tpl-fsaverage_hemi-R_atlas-Schaefer2018_seg-17n_scale-500_dseg.tsv,
+    tpl-fsaverage_hemi-R_atlas-Schaefer2018_seg-17n_scale-600_dseg.tsv,
+    tpl-fsaverage_hemi-R_atlas-Schaefer2018_seg-17n_scale-700_dseg.tsv,
+    tpl-fsaverage_hemi-R_atlas-Schaefer2018_seg-17n_scale-800_dseg.tsv,
+    tpl-fsaverage_hemi-R_atlas-Schaefer2018_seg-17n_scale-900_dseg.tsv,
+    tpl-fsaverage_hemi-R_atlas-Schaefer2018_seg-7n_scale-1000_dseg.tsv,
+    tpl-fsaverage_hemi-R_atlas-Schaefer2018_seg-7n_scale-100_dseg.tsv,
+    tpl-fsaverage_hemi-R_atlas-Schaefer2018_seg-7n_scale-200_dseg.tsv,
+    tpl-fsaverage_hemi-R_atlas-Schaefer2018_seg-7n_scale-300_dseg.tsv,
+    tpl-fsaverage_hemi-R_atlas-Schaefer2018_seg-7n_scale-400_dseg.tsv,
+    tpl-fsaverage_hemi-R_atlas-Schaefer2018_seg-7n_scale-500_dseg.tsv,
+    tpl-fsaverage_hemi-R_atlas-Schaefer2018_seg-7n_scale-600_dseg.tsv,
+    tpl-fsaverage_hemi-R_atlas-Schaefer2018_seg-7n_scale-700_dseg.tsv,
+    tpl-fsaverage_hemi-R_atlas-Schaefer2018_seg-7n_scale-800_dseg.tsv,
+    tpl-fsaverage_hemi-R_atlas-Schaefer2018_seg-7n_scale-900_dseg.tsv,
+    tpl-fsaverage_hemi-R_atlas-Schaefer2018_seg-kong17n_scale-1000_dseg.tsv,
+    tpl-fsaverage_hemi-R_atlas-Schaefer2018_seg-kong17n_scale-100_dseg.tsv,
+    tpl-fsaverage_hemi-R_atlas-Schaefer2018_seg-kong17n_scale-200_dseg.tsv,
+    tpl-fsaverage_hemi-R_atlas-Schaefer2018_seg-kong17n_scale-300_dseg.tsv,
+    tpl-fsaverage_hemi-R_atlas-Schaefer2018_seg-kong17n_scale-400_dseg.tsv,
+    tpl-fsaverage_hemi-R_atlas-Schaefer2018_seg-kong17n_scale-500_dseg.tsv,
+    tpl-fsaverage_hemi-R_atlas-Schaefer2018_seg-kong17n_scale-600_dseg.tsv,
+    tpl-fsaverage_hemi-R_atlas-Schaefer2018_seg-kong17n_scale-700_dseg.tsv,
+    tpl-fsaverage_hemi-R_atlas-Schaefer2018_seg-kong17n_scale-800_dseg.tsv,
+    tpl-fsaverage_hemi-R_atlas-Schaefer2018_seg-kong17n_scale-900_dseg.tsv.
+
 ## Fri Dec 11 00:00:00 2026 - FreeSurfer 7 surfaces, Schaefer2018 Kong2022, brainnetome key 0, brain mask storage
 The 164k white and pial surfaces of both hemispheres are converted again from FreeSurfer
 7.2.0's fsaverage (surf/{lh,rh}.{white,pial}, mris_convert; scripts/surfaces_fs7.py). The files
