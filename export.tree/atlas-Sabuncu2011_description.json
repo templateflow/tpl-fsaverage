@@ -1,0 +1,26 @@
+{
+  "Name": "'Cortical Hubs' (CHubs) from the OASIS template, distributed by FreeSurfer 7",
+  "License": "LicenseRef-FreeSurfer",
+  "Description": "Cortical hubs (CHubs) estimated from the OASIS data, as FreeSurfer distributes them.",
+  "Authors": [
+    "Sabuncu MR",
+    "Desikan RS",
+    "Sepulcre J",
+    "Yeo BTT",
+    "Liu H",
+    "Schmansky NJ",
+    "Reuter M",
+    "Weiner MW",
+    "Buckner RL",
+    "Sperling RA",
+    "Fischl B"
+  ],
+  "Curators": [
+    "Aleman-Gomez Y",
+    "Esteban O"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1001/archneurol.2011.167",
+    "https://surfer.nmr.mgh.harvard.edu/fswiki/Chubs"
+  ]
+}

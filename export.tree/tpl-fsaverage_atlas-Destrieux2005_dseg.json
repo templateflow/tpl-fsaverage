@@ -1,0 +1,4 @@
+{
+  "DeprecationNote": "This atlas was updated in 2009 and Destrieux2009 SHOULD be used instead",
+  "Provenance": "Converted with `mris_convert` from `$FREESURFER_HOME/subjects/fsaverage/label/{l,r}h.aparc.a2005s.annot`"
+}
