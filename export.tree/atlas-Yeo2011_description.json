@@ -1,0 +1,28 @@
+{
+  "Name": "Cortical Parcellation Estimated by Intrinsic Functional Connectivity, distributed by FreeSurfer 7",
+  "License": "LicenseRef-FreeSurfer",
+  "Description": "Parcellations of the cerebral cortex into 7 and 17 networks, estimated by intrinsic functional connectivity in 1000 subjects.",
+  "Authors": [
+    "Yeo BTT",
+    "Krienen FM",
+    "Sepulcre J",
+    "Sabuncu MR",
+    "Lashkari D",
+    "Hollinshead M",
+    "Roffman JL",
+    "Smoller JW",
+    "Zöllei L",
+    "Polimeni JR",
+    "Fischl B",
+    "Liu H",
+    "Buckner RL"
+  ],
+  "Curators": [
+    "Aleman-Gomez Y",
+    "Esteban O"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1152/jn.00338.2011",
+    "https://surfer.nmr.mgh.harvard.edu/fswiki/CorticalParcellation_Yeo2011"
+  ]
+}
